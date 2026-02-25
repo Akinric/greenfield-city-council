@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servive Form</title>
+</head>
+<body>
+   <h1>Citizen Services Request Form</h1>
+    <for method="get">
+
+        <!-- Personal Information Fieldset -->
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="fullname">Full Name:</label>
+            <input type="text" placeholder="Fullname"
+            id="fullname" name="fullname" required>
+
+            <label for="email">Email:</label>
+            <input type="email" placeholder="segun@example.com"id="email" name="email" required>
+
+            <label for="phone">Phone:</label>
+            <input type="tel" placeholder="081........"
+            id="phone" name="phone" required>
+
+            <label for="nid">National ID Number:</label>
+            <input type="text" placeholder="Your 11 digits number"id="nid" name="nid" maxlength="20" required>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+
+            <label>Gender:</label>
+            <input type="radio" id="male" name="gender" value="male" required>
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female" required>
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="gender" value="other" required>
+            
+            <label for="address">Home Address:</label> 
+            <textarea id="address" name="address" rows="3" required></textarea>
+        </fieldset>
+
+        <!-- Service Request Details Fieldset -->
+        <fieldset>
+            <legend>Service Request Details</legend>
+
+            <label for="service">Service Type:</label>
+            <select id="service" name="service" required>
+                <option value="">Select Service</option>
+                <option value="passport">Passport</option>
+                <option value="driver_license">Driver's License</option>
+                <option value="birth_certificate">Birth Certificate</option>
+                <option value="other">Other</option>
+            </select>
+
+            <label>Request Priority:</label>
+            <input type="radio" id="normal" name="priority" value="normal" required>
+            <label for="normal">Normal</label>
+            <input type="radio" id="urgent" name="priority" value="urgent" required>
+            <label for="urgent">Urgent</label>
+
+            <label for="document">Upload Document:</label>
+            <input type="file" id="document" name="document">
+
+            <label for="comments">Additional Comments:</label>
+            <textarea id="comments" name="comments" rows="3"></textarea>
+        </fieldset>
+
+        <!-- Declaration Fieldset -->
+        <fieldset>
+            <legend>Declaration</legend>
+
+            <input type="checkbox" id="declaration" name="declaration" required>
+            <label for="declaration">I confirm all information is accurate</label>
+        </fieldset>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+
+</body>
+</html>
